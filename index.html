@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h1>Zadanie 1: Identyfikacja i poprawa użycia stałych </h1>
+<p>
+    let nazwaSklepu = 'TechStore';<br>
+    <br>
+    let maxIloscProduktowWKoszyku = 50;<br>
+    <br>
+    let procentRabatu = 0;<br>
+    <br>
+    let cenaZaWysylke = 15.99;<br>
+    <br>
+    let nazwaUzytkownika = 'jan.kowalski';<br>
+    <br>
+
+
+    // Później w kodzie:<br>
+    <br>
+    procentRabatu = 10; // Użytkownik otrzymał rabat<br>
+    <br>
+    maxIloscProduktowWKoszyku = 75; // Przypadkowa zmiana przez programistę<br>
+    <br>
+    ===================================ROZWIĄZANIE=======================================<br>
+
+    const nazwaSklepu = 'TechStore'; - Nazwa sklepu jest stała i nie powinna się zmieniać w trakcie działania programu.<br>
+    <br>
+    let maxIloscProduktowWKoszyku = 50; - Maksymalna ilość produktów w koszyku może być modyfikowana, więc pozostaje zmienną.<br>
+    <br>
+    let procentRabatu = 0; - Procent rabatu zmienia się w zależności od promocji lub innych warunków, dlatego musi być zmienną.<br>
+    <br>
+    const cenaZaWysylke = 15.99; - Cena za wysyłkę jest zazwyczaj stała. Użycie const pomaga zabezpieczyć ją przed przypadkowymi zmianami.<br>
+    <br>
+    let nazwaUzytkownika = 'jan.kowalski'; - Nazwa użytkownika jest zmienną, ponieważ reprezentuje dane specyficzne dla danego użytkownika.<br>
+
+
+</p>
+</body>
+</html>
